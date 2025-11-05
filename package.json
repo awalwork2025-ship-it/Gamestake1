@@ -1,0 +1,18 @@
+{
+  "name": "gamestake1",
+  "version": "1.0.0",
+  "description": "Payment processing platform with KYC and anti-fraud capabilities",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "docker-compose up",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
